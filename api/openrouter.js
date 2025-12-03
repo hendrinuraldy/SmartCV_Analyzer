@@ -199,11 +199,11 @@ Return dalam format JSON dengan:
             headers: {
                 "Authorization": `Bearer ${apiKey}`,
                 "Content-Type": "application/json",
-                "HTTP-Referer": "https://smart-cv-analyzerrr.vercel.app", // sesuai domain kamu
+                "HTTP-Referer": "https://smart-cv-analyzer.vercel.app", // sesuai domain kamu
                 "X-Title": "Smart CV Analyzer"
             },
             body: JSON.stringify({
-                model: "mistralai/mistral-small-3.2-24b-instruct:free",
+                model: "mistralai/mistral-small-3.1-24b-instruct:free",
                 messages: [
                     { role: "system", content: systemPrompt },
                     { role: "user", content: prompt }
